@@ -4,8 +4,8 @@
 class Bump < Formula
   desc "Check and update package dependencies"
   homepage "https://github.com/MilosRandelovic/homebrew-bump"
-  url "https://github.com/MilosRandelovic/homebrew-bump/archive/refs/tags/v2.2.1.tar.gz"
-  sha256 "b540883c837feac0cc58cac1875689e48ada61e9fa107ee5cc55fe46482f5845"
+  url "https://github.com/MilosRandelovic/homebrew-bump/archive/refs/tags/v2.2.2.tar.gz"
+  sha256 "8a2d30a4e6337f71ba66228a64ceda3c0b7ffd379e662b15292b4d94a4c0bfc9"
   license "MIT"
 
   depends_on "go" => :build
