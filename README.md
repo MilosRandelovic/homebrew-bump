@@ -248,6 +248,8 @@ A [VS Code extension](https://github.com/MilosRandelovic/vscode-bump) is also av
 
 Merge a bump-core dependency update to `main` to create the matching source release. The release workflow then opens a separate formula update pull request containing the release archive URL and checksum; merge that pull request to publish the new Homebrew formula without creating another release.
 
+A pull request that changes the CLI adds its lines to `CHANGELOG.md` under the day it was opened, in New Zealand time; they become the notes of the next release.
+
 For CLI changes needed by a core API removal, follow the [bump-core release order](https://github.com/MilosRandelovic/bump-core#release).
 
 ## Contributing

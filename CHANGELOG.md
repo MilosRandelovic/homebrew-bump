@@ -2,7 +2,7 @@
 
 Starting with v2.0.0, all core logic lives in [bump-core](https://github.com/MilosRandelovic/bump-core). See the [bump-core changelog](https://github.com/MilosRandelovic/bump-core/blob/main/CHANGELOG.md) for details on version checking, parsing, and update logic changes.
 
-This file tracks CLI-specific changes (flags, output formatting, terminal UI), grouped by the day each pull request was opened, in New Zealand time, newest first; 2.2.1 and earlier are grouped by version. Each later release on GitHub lists the entries it shipped.
+This file tracks CLI-specific changes (flags, output formatting, terminal UI), grouped by the day each pull request was opened, in New Zealand time, newest first; 2.2.1 and earlier are grouped by version, and 2.2.2 has no entry. The GitHub release of each version after 2.2.2 lists the entries it shipped, or its commits when it shipped none.
 
 ## [2.2.1]
 
