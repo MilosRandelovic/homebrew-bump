@@ -40,6 +40,7 @@ jobs:
       with:
         tag: ${{ steps.version.outputs.tag }}
         github-token: ${{ secrets.GITHUB_TOKEN }}
+        changelog: CHANGELOG.md
 
     - name: Update Homebrew Formula
       if: steps.version.outputs.exists == 'false'
