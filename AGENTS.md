@@ -52,11 +52,11 @@ Users install from the tap with `brew tap MilosRandelovic/bump`, trust the formu
 
 The release workflow builds the commands once and checks the resulting artifacts with `scripts/smoke-test.sh`. PR CI runs the fixture tests with `make test-smoke`. The [release instructions](README.md#release) describe the dependency and formula updates.
 
-The formula update changes only the release archive URL and checksum. Its merge is excluded from another release so the workflow cannot loop. Releases intentionally contain the repository source archives only; no binary assets or backfill workflow are required.
+The formula update changes only the release archive URL and checksum. Its merge raises no version, so the workflow finds the version's tag and releases nothing, and cannot loop. A pull request that changes the CLI adds its lines to `CHANGELOG.md` under the day it was opened, in New Zealand time, because it ships with the next bump-core version; the lines added since the last tag are the release's notes, or the commit subjects when there are none. Releases intentionally contain the repository source archives only; no binary assets or backfill workflow are required.
 
 Automated formula update pull requests use `WORKFLOW_PAT` so their branches trigger CI before merge.
 
-The formula uses the canonical `/archive/refs/tags/<tag>.tar.gz` URL. Workflow actions use their latest supported major tags, and every checkout step has an explicit name.
+The formula uses the canonical `/archive/refs/tags/<tag>.tar.gz` URL. Third-party workflow actions use their latest supported major tags; the ci-actions ones are used at `@main`, and every checkout step has an explicit name.
 
 Validate workflow edits locally with `make workflow-lint`; Actionlint is intentionally not part of CI because CI should validate the product rather than validate its own workflow syntax.
 
