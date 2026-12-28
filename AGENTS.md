@@ -56,7 +56,7 @@ The formula update changes only the release archive URL and checksum. Its merge 
 
 Automated formula update pull requests use `WORKFLOW_PAT` so their branches trigger CI before merge.
 
-The formula uses the canonical `/archive/refs/tags/<tag>.tar.gz` URL. Workflow actions use their latest supported major tags, and every checkout step has an explicit name.
+The formula uses the canonical `/archive/refs/tags/<tag>.tar.gz` URL. Third-party workflow actions use their latest supported major tags; the ci-actions ones are used at `@main`, and every checkout step has an explicit name.
 
 Validate workflow edits locally with `make workflow-lint`; Actionlint is intentionally not part of CI because CI should validate the product rather than validate its own workflow syntax.
 
